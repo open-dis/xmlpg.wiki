@@ -1,6 +1,6 @@
 Xmlpg gets you close to, but not exactly at, the final code for a working DIS spec implementation.
 To address this, there are some manual changes that should be made after running Xmlpg each time.
-In the "old days" these changes were tracked as a folder of Unix patch files within each language repo (e.g. `/patches`)
+In the "old days" these changes were tracked as a folder of Unix patch files within each language repo (e.g. [/patches](https://github.com/open-dis/open-dis-cpp/commit/853b243bdb95a988d38d07b16cd27502afe85cfd)).
 When Xmlpg was in heavy development, Xmlpg was re-run regularly and the folder of patches were reapplied to the output each time.
 Fast forard, Xmlpg reached a state that the generated output was "good enough", and the Xmlpg tool was not being re-run anymore. 
 As the community found issues with the generated output, GitHub issues were logged, pull requests submitted and the changes were applied directly to the git repository as git commits.
