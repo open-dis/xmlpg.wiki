@@ -1,5 +1,5 @@
 Xmlpg gets you close to, but not exactly at a working DIS spec implementation.
-To address this, there are some manual changes that need to be applied to the generated code after running Xmlpg.
+To address this, there are some manual changes that need to be applied to the generated code.
 The following table will represent an analysis into what key changes that have been made to each language, and in which other langauges they have also been applied.
 
 In the "old days" these changes were tracked as a folder of Unix patch files within each language repo (e.g. [/patches](https://github.com/open-dis/open-dis-cpp/commit/853b243bdb95a988d38d07b16cd27502afe85cfd)).
