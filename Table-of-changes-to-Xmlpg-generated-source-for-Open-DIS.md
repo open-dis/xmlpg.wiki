@@ -20,6 +20,6 @@ Table instructions:
 | Change | open-dis-java | open-dis-cpp | open-dis-javascript | open-dis-python | open-dis-csharp |
 | --- | --- |--- |--- |--- |--- |
 | `Pdu` class `#getLength` should return `#getMarshalledSize` instead of the `length` field | Yes | Yes | No | No | No |
-| `VariableDatum` class to pad buffer on 64 bit boundary. Affects `#marshall` and `#unmarshall`. | TBD| TBD | TBD | TBD | TBD |
-| `Marking` class to ensure content set by `#setCharacters` is truncated or padded to 11 characters. | Yes | Yes | Yes | Yes| TBD |
+| `VariableDatum` class should pad buffer on 64 bit boundary. Affects `#marshall` and `#unmarshall`. | TBD| TBD | TBD | TBD | TBD |
+| `Marking` class should ensure content set by `#setCharacters` is truncated or padded to 11 characters. | Yes | Yes | Yes | Yes| TBD |
 
