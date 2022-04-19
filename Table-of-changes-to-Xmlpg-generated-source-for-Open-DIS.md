@@ -21,5 +21,5 @@ Table instructions:
 | --- | --- |--- |--- |--- |--- |
 | `Pdu#getLength` should return `Pdu#getMarshalledSize` instead of the `length` field | Yes | Yes | No | No | No |
 | `VariableDatum` class to pad buffer on 64 bit boundary. Affects `#marshall` and `#unmarshall`. | TBD| TBD | TBD | TBD | TBD |
-| `Marking` class to ensure content is no more, no less than 11 characters. | TBD| TBD | TBD | TBD | TBD |
+| `Marking` class to ensure content set by `#setCharacters` is truncated or padded to 11 characters. | Yes | Yes | Yes | Yes| TBD |
 
