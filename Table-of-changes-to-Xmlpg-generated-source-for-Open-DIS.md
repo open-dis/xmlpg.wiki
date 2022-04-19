@@ -10,16 +10,15 @@ This was to encourage community contribution, but the downside was the divide be
 It became a great challenge to backport a change from one language to all the other languages too.
 It was easy to forget and not trivial to lookup if a change had been backported to one, some, or all language implementations.
 
-
-
 Goals:
 1. Increase awareness into what common changes are required to the implementations.
 2. Support a process to backport common changes to all languages.
 
 Table instructions:
-1. Record a a yes/no as to whether the change has been applied to each language. Better is a commit or line ref. Even better is a unit test ref.
+1. Record a a Yes, No or NA as to whether the change has been applied to each language. Better is a commit or line ref. Even better is a unit test ref.
 
 | Change | open-dis-java | open-dis-cpp | open-dis-javascript | open-dis-python | open-dis-csharp |
 | --- | --- |--- |--- |--- |--- |
 | `Pdu#getLength` should return `Pdu#getMarshalledSize` instead of the `length` field | Yes | Yes | No | No | No |
+| `VariableDatum` size needs to be padded on 64 bit boundary. Affects `#marshall` and `#unmarshall`. | TBD| TBD | TBD | TBD | TBD |
 
