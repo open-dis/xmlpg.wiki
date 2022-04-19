@@ -1,5 +1,7 @@
 Xmlpg gets you close to, but not exactly at, the final code for a working DIS spec implementation.
 To address this, there are some manual changes that should be made after running Xmlpg each time.
+The following table will represent an analysis into the changes that have been made to each language, and in which other langauges they have been applied.
+
 In the "old days" these changes were tracked as a folder of Unix patch files within each language repo (e.g. [/patches](https://github.com/open-dis/open-dis-cpp/commit/853b243bdb95a988d38d07b16cd27502afe85cfd)).
 When Xmlpg was in heavy development, Xmlpg was re-run regularly and the folder of patches were reapplied to the output each time.
 Fast forard, Xmlpg reached a state that the generated output was "good enough", and the Xmlpg tool was not being re-run anymore. 
@@ -8,7 +10,7 @@ This was to encourage community contribution, but the downside was the divide be
 It became a great challenge to backport a change from one language to all the other languages too.
 It was easy to forget and not trivial to lookup if a change had been backported to one, some, or all language implementations.
 
-The following table will represent an analysis into the key changes that have been made to each language, and in which other langauges they have also been made. 
+
 
 Goals:
 1. Increase awareness into what common changes are required to the implementations.
