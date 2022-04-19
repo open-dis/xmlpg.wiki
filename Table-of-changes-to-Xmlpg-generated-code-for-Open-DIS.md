@@ -23,6 +23,6 @@ Table instructions:
 | `VariableDatum` class should pad buffer on 64 bit boundary. Affects `#marshall` and `#unmarshall`. | TBD | TBD | TBD | TBD | TBD |
 | `Marking` class should ensure content set by `#setCharacters` is truncated or padded to 11 characters. | Yes | Yes | Yes | Yes| TBD |
 | Replace all uses of `OneByteChunk` class with byte array. | Yes | TBD | TBD | TBD | TBD |
-| `SignalPdu` class `getDataLength` should return the length measured in bits and not in bytes. | [Yes](https://github.com/open-dis/open-dis-java/issues/3)| TBD | TBD | TBD | TBD |
+| `SignalPdu` class `getDataLength` should return the length in bits and not in bytes. | [Yes](https://github.com/open-dis/open-dis-java/issues/3)| TBD | TBD | TBD | TBD |
 | `TransmitterPdu` class - Each Modulation Parameter should only be 16 bits. The wrong data type used. | [Yes](https://github.com/open-dis/open-dis-java/commit/68363f3487dbff269a734e80b46ac8828aa78a05)| TBD | TBD | TBD | TBD |
 
