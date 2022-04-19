@@ -1,0 +1,23 @@
+Xmlpg gets you close to, but not exactly at, the final code for a working DIS spec implementation.
+To address this, there are some manual changes that should be made after running Xmlpg each time.
+In the "old days" these changes were tracked as a folder of Unix patch files within each language repo (e.g. `/patches`)
+When Xmlpg was in heavy development, Xmlpg was re-run regularly and the folder of patches were reapplied to the output each time.
+Fast forard, Xmlpg reached a state that the generated output was "good enough", and the Xmlpg tool was not being re-run anymore. 
+As the community found issues with the generated output, GitHub issues were logged, pull requests submitted and the changes were applied directly to the git repository as git commits.
+This was to encourage community contribution, but the downside was the divide between the output of the Xmlpg tool and the git repositories grew and the divide between each language implementation grew.
+It became a great challenge to backport a change from one language to all the other languages too.
+It was easy to forget and not trivial to lookup if a change had been backported to one, some, or all language implementations.
+
+The following table will represent an analysis into the key changes that have been made to each language, and in which other langauges they have also been made. 
+
+Goals:
+1. Increase awareness into what common changes are required to the implementations.
+2. Support a process to backport common changes to all languages.
+
+Table instructions:
+1. Record a a yes/no as to whether the change has been applied to each language. Better is a commit or line ref. Even better is a unit test ref.
+
+| Change | open-dis-java | open-dis-cpp | open-dis-javascript | open-dis-python | open-dis-csharp |
+| --- | --- |--- |--- |--- |--- |
+| `Pdu#getLength` should return `Pdu#getMarshalledSize` instead of the `length` field | Yes | Yes | No | No | No |
+
