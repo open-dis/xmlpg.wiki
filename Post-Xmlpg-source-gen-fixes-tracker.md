@@ -8,7 +8,7 @@ The problem is that often the same issue and solution applies to all the open-di
 The following table is an attempt at listing all these issues and solutions (with commit or PR ref, unit test, and sample PDU). 
 By tracking them in this manner it increases the likelihood of keeping the languages synchronized and improving the stability and usefulness of the language implementations.
 
-| Issue | open-dis-java | open-dis-cpp | open-dis-js | open-dis-python | open-dis-csharp |
+| Issue | open-dis-java | open-dis-cpp | open-dis-javascript | open-dis-python | open-dis-csharp |
 | --- | --- |--- |--- |--- |--- |
-| `Pdu#getLength` should return `Pdu#getMarshalledSize` instead of the `length` field | Yes/No ref | Yes/No ref | Yes/No ref | Yes/No ref |Yes/No ref |
+| `Pdu#getLength` should return `Pdu#getMarshalledSize` instead of the `length` field | Yes | Yes | No | No | No |
 
