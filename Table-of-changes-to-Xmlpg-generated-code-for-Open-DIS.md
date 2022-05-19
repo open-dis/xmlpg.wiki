@@ -15,7 +15,7 @@ Goals:
 2. Support a process to backport common changes to all languages.
 
 Table instructions:
-1. Record a a Yes, No or NA as to whether the change has been applied to each language. Better is a commit or line ref. Even better is a unit test ref.
+1. Record a a Yes, No, NA or TBD as to whether the change has been applied to each language. Better is a commit or line ref. Even better is a unit test ref.
 
 | Change | open-dis-java | open-dis-cpp | open-dis-javascript | open-dis-python | open-dis-csharp |
 | --- | --- |--- |--- |--- |--- |
