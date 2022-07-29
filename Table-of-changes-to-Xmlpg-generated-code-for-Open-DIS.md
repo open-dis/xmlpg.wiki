@@ -1,6 +1,8 @@
-Xmlpg gets you close to, but not exactly at a working DIS spec implementation.
+The Xmlpg code generator used by the Open DIS project gets you close to, but not exactly at a working DIS spec implementation.
 To address this, there are some manual changes that need to be applied to the generated code.
-The following table will represent an analysis into what key changes that have been made to each language, and in which other langauges they have also been applied.
+The following table is an attempt to capture all the key changes that have been made, and in which other langauges they have also been applied or still need to be applied.
+
+Historic context:
 
 In the "old days" these changes were tracked as a folder of Unix patch files within each language repo (e.g. [/patches](https://github.com/open-dis/open-dis-cpp/commit/853b243bdb95a988d38d07b16cd27502afe85cfd)).
 When Xmlpg was in heavy development, Xmlpg was re-run regularly and the folder of patches were reapplied to the output each time.
@@ -23,7 +25,8 @@ Table instructions:
 | `VariableDatum` class should pad buffer on 64 bit boundary. Affects `#marshall` and `#unmarshall`. | TBD | TBD | TBD | TBD | TBD |
 | `Marking` class should ensure content set by `#setCharacters` is truncated or padded to 11 characters. | Yes | Yes | Yes | Yes| TBD |
 | Replace all uses of `OneByteChunk` class with byte array. | Yes | TBD | TBD | TBD | TBD |
-| `SignalPdu` class `getDataLength` should return the length in bits and not in bytes. | [Yes](https://github.com/open-dis/open-dis-java/issues/3)| TBD | TBD | TBD | TBD |
+| `SignalPdu` class `#getDataLength` should return the length in bits and not in bytes. | [Yes](https://github.com/open-dis/open-dis-java/issues/3)| TBD | TBD | TBD | TBD |
 | `TransmitterPdu` class - Each Modulation Parameter should only be 16 bits. The wrong data type used. | [Yes](https://github.com/open-dis/open-dis-java/commit/68363f3487dbff269a734e80b46ac8828aa78a05)| TBD | TBD | TBD | TBD |
 | `EntityId` add `#hashCode` | [Yes](https://github.com/open-dis/open-dis-java/pull/79) | TBD | TBD | TBD | TBD |
+| `SetDataPdu` class refactor to use `VariableDatum` and `FixedDatum` classes | [Yes](https://github.com/open-dis/open-dis-java/commit/6f39080338938fc4acb24839bbeab18b16731424) | [TODO](https://github.com/open-dis/open-dis-cpp/issues/71) | TBD | TBD | TBD |
 
