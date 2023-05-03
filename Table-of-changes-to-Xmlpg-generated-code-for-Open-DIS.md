@@ -30,4 +30,4 @@ Table instructions:
 | `EntityId` add `#hashCode` | [Yes](https://github.com/open-dis/open-dis-java/pull/79) | TBD | TBD | TBD | TBD |
 | `SetDataPdu` class refactor to use `VariableDatum` and `FixedDatum` classes | [Yes](https://github.com/open-dis/open-dis-java/commit/6f39080338938fc4acb24839bbeab18b16731424) | [TODO](https://github.com/open-dis/open-dis-cpp/issues/71) | TBD | TBD | TBD |
 | `Transmitter PDU` `BeamAntennaPattern` reference system field is 8-bits. The wrong data type is used (byte not short) | [Yes](https://github.com/open-dis/open-dis-java/pull/91)| TBD | TBD | TBD | TBD |
-
+| `Articulation parameter` is either a parameter value (first 32 bits) or an entity type record dependent on the parameter type designator field | [Yes](https://github.com/open-dis/open-dis-java/pull/104)| TBD | TBD | TBD | TBD |
