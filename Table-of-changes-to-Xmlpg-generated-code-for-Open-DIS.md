@@ -29,5 +29,5 @@ Table instructions:
 | `TransmitterPdu` class - Each Modulation Parameter should only be 16 bits. The wrong data type used. | [Yes](https://github.com/open-dis/open-dis-java/commit/68363f3487dbff269a734e80b46ac8828aa78a05)| TBD | TBD | TBD | TBD |
 | `EntityId` add `#hashCode` | [Yes](https://github.com/open-dis/open-dis-java/pull/79) | TBD | TBD | TBD | TBD |
 | `SetDataPdu` class refactor to use `VariableDatum` and `FixedDatum` classes | [Yes](https://github.com/open-dis/open-dis-java/commit/6f39080338938fc4acb24839bbeab18b16731424) | [TODO](https://github.com/open-dis/open-dis-cpp/issues/71) | TBD | TBD | TBD |
-| `Transmitter PDU` `BeamAntennaPattern` reference system field is a byte, not short | [Yes](https://github.com/open-dis/open-dis-java/pull/91)| TBD | TBD | TBD | TBD |
+| `Transmitter PDU` `BeamAntennaPattern` reference system field is 8-bits. The wrong data type is used (byte not short) | [Yes](https://github.com/open-dis/open-dis-java/pull/91)| TBD | TBD | TBD | TBD |
 
