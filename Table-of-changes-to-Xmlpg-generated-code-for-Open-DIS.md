@@ -23,6 +23,7 @@ Table instructions:
 | --- | --- |--- |--- |--- |--- |
 | `Pdu` class `#getLength` should return `#getMarshalledSize` instead of the `length` field | [Yes](https://github.com/open-dis/open-dis-java/blob/master/src/main/java/edu/nps/moves/dis/Pdu.java#L58) | [Yes](https://github.com/open-dis/open-dis-cpp/blob/master/src/dis6/Pdu.cpp#L71) | No | No | No |
 | `VariableDatum` class should pad buffer on 64 bit boundary. Affects `#marshall` and `#unmarshall`. | TBD | TBD | TBD | TBD | TBD |
+| `VariableDatum` length measured in bits not bytes | [Yes](https://github.com/open-dis/open-dis-java/commit/5ea2ad6d744d7d168061e45e3e91620c13dda1f5) | TBD | [Yes DIS 7](https://github.com/open-dis/open-dis-javascript/commit/202e08504d3d70f88f08f4bfc24246b7ccf7d0ca), No DIS 6| TBD | TBD |
 | `Marking` class should ensure content set by `#setCharacters` is truncated or padded to 11 characters. | [Yes](https://github.com/open-dis/open-dis-cpp/blob/master/src/dis6/Pdu.cpp#L71) | No | Yes | Yes| TBD |
 | Replace all uses of `OneByteChunk` class with byte array. | [Yes](https://github.com/open-dis/open-dis-java/pull/44) | [Yes](https://github.com/open-dis/open-dis-cpp/issues/80) | TBD | TBD | TBD |
 | `SignalPdu` class `#getDataLength` should return the length in bits and not in bytes. | [Yes](https://github.com/open-dis/open-dis-java/issues/3)| [TODO](https://github.com/open-dis/open-dis-cpp/issues/10) | TBD | TBD | TBD |
