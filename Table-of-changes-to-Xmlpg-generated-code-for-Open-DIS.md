@@ -19,7 +19,7 @@ Goals:
 Table instructions:
 1. Record a a Yes, No, NA or TBD as to whether the change has been applied to each language. Better is a commit or line ref. Even better is a unit test ref.
 
-| Change | open-dis-java | open-dis-cpp | open-dis-javascript | open-dis-python | open-dis-csharp | xmlpg |
+| Change | [open-dis-java](https://github.com/open-dis/open-dis-java) | [open-dis-cpp](https://github.com/open-dis/open-dis-cpp) | [open-dis-javascript](https://github.com/open-dis/open-dis-javascript) | [open-dis-python](https://github.com/open-dis/open-dis-python) | [open-dis-csharp](https://github.com/open-dis/open-dis-csharp) | [xmlpg](https://github.com/open-dis/xmlpg) |
 | --- | --- |--- |--- |--- |--- |--- |
 | `Pdu` class `#getLength` should return `#getMarshalledSize` instead of the `length` field | [Yes](https://github.com/open-dis/open-dis-java/blob/master/src/main/java/edu/nps/moves/dis/Pdu.java#L58) | [Yes](https://github.com/open-dis/open-dis-cpp/blob/master/src/dis6/Pdu.cpp#L71) | No | No | No | TBD |
 | `VariableDatum` class should pad buffer on 64 bit boundary. Affects `#marshall` and `#unmarshall`. | TBD | TBD | TBD | TBD | TBD | TBD |
