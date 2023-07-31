@@ -1,5 +1,6 @@
-The Xmlpg code generator used by the Open DIS project gets you close to, but not exactly at a working DIS spec implementation.
-To address this, there are some manual changes that need to be applied to the generated code.
+The Xmlpg code generator was used by the Open DIS project (up until ~2018) to produce a 95% starting point of a DIS spec implementation for multiple languages.
+However there are some flaws with the generated code.
+To address this, there are several changes that must be applied to the generated code.
 The following table is an attempt to capture all the key changes that have been made, and in which other langauges they have also been applied or still need to be applied.
 
 Historic context:
